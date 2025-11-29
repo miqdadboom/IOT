@@ -1,0 +1,7 @@
+name: dart_mqtt_lab
+description: MQTT Lab with Dart Publishers and Subscribers
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  mqtt_client: ^9.8.1
